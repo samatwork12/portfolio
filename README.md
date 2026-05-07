@@ -14,6 +14,6 @@ This repo is three case studies on systems I designed and shipped. They're writt
 
 ## Contact
 
-- Email: sam091104@gmail.com
+- Email: samahmed091104@gmail.com
 
 If you'd like to talk about any of these systems in more detail, or about platform / AI-infrastructure roles, drop me a line.
